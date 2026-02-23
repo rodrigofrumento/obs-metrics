@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+obs_metrics/app.py
+obs_metrics.egg-info/PKG-INFO
+obs_metrics.egg-info/SOURCES.txt
+obs_metrics.egg-info/dependency_links.txt
+obs_metrics.egg-info/top_level.txt
